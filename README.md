@@ -12,13 +12,13 @@
 I used Generative AI tools as a learning and productivity aid during these projects. I used them to clarify machine learning concepts, debug Python errors, suggest ways to structure code, and review my explanations for clarity. I wrote, ran and validated all code and analysis myself in Google Colab, and I checked AI-generated suggestions against course materials and my own results before using them. The final work, interpretations and conclusions are my own.<br>
 
 ## Projects completed in this course:<br>
-Project 1 Chapter 1: Machine Learning Review<br>
-Project 2 Chapter 3: Classification<br>
-Project 3 Chapter 5: Support Vector Machines<br>
-Project 4 Chapter 6: Decision Trees<br>
-Project 5 Chapter 8: Dimensionality Reduction<br>
-Project 6 Chapter 10: Artificial Neural Networks<br>
-Project 7 Chapter 16: Natural Language Processing<br>
+* [Project 1 Chapter 1: Machine Learning Review](https://drive.google.com/file/d/1GvGudmxVAr-n7_TuDIKK5D-J1k8n7Bu6/view?usp=sharing)<br>
+* [Project 2 Chapter 3: Classification](https://colab.research.google.com/drive/1it23y1vAEE7_ACC8p-9ERiGrNqLmJ25u)<br>
+* [Project 3 Chapter 5: Support Vector Machines](https://colab.research.google.com/drive/1O3FVv--gIWimCKiZgl8KsA7sAgvJB2-Q)<br>
+* [Project 4 Chapter 6: Decision Trees](https://colab.research.google.com/drive/1IAcrsXyHUk4SRVgYdFUfTwnTUxlYHyml)<br>
+* [Project 5 Chapter 8: Dimensionality Reduction](https://colab.research.google.com/drive/1pqa1e3_Rwh90YZx_BKn2jBmJ172Uswph)<br>
+* [Project 6 Chapter 10: Artificial Neural Networks](https://colab.research.google.com/drive/1GhwkCTaQKjjblvpxo-nolqDcOgKmFv4N)<br>
+* [Project 7 Chapter 16: Natural Language Processing](https://colab.research.google.com/drive/1kezj7GMTwVBs83iTMVc3Dl95fIcbGtHE)<br>
 
 ## Link to the Project Notebooks:<br>
 [Link to Project on Google](https://drive.google.com/drive/folders/1MBkNZK5BQ7KLrz9oI7asX5BQmSF2oFOe?usp=sharing)
